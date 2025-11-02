@@ -13,9 +13,9 @@ Vous trouverez ici toute la documentation nécessaire pour installer, configurer
 *   **Utilisation Quotidienne**
     *   [➡️ 2. Intégration au Tableau de Bord Énergie](./2.-Intégration-au-Tableau-de-Bord-Énergie.md)  
         *Configurer votre tableau de bord Énergie avec les capteurs fournis.*
-    *   [➡️ 3. Utilisation avec Power Flow Card Plus](./4.-Utilisation-avec-Power-Flow-Card-Plus.md)  
+    *   [➡️ 3. Utilisation avec Power Flow Card Plus](./3.-Utilisation-avec-Power-Flow-Card-Plus.md)  
         *Un guide complet pour visualiser vos flux d'énergie en temps réel avec cette carte populaire.*
-    *   [➡️ 4. Entités Fournies par l'Intégration](./3.-Entités-Fournies-par-l'Intégration.md)  
+    *   [➡️ 4. Entités Fournies par l'Intégration](./4.-Entités-Fournies-par-l'Intégration.md)  
         *Description détaillée de tous les capteurs, switchs et autres entités créés par l'intégration.*
 
 *   **Fonctionnalités Avancées**
