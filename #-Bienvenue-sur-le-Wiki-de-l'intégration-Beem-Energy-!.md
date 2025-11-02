@@ -1,5 +1,3 @@
-# Bienvenue sur le Wiki de l'intégration Beem Energy !
-
 Vous trouverez ici toute la documentation nécessaire pour installer, configurer et maîtriser l'intégration Beem Energy pour Home Assistant.
 
 ---
